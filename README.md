@@ -1,12 +1,31 @@
-# Extion-Infotech-Project
-Network Vulnerability Assessment &amp; Web Vulnerability 
+# Security assessment internship · Extion Infotech
 
-Personally Used Tools in this Project:
-•	Nessus: A comprehensive vulnerability scanning tool that can identify a wide range of vulnerabilities across the network infrastructure.
-•	Nexpose Community: An open-source vulnerability-scanning tool developed by Rapid7 that can automatically detect new devices and evaluate vulnerabilities.
-•	Nikto: An open-source web server scanner that can check for outdated server versions and scan for potentially dangerous files and programs.
-•	Wireshark: A powerful network protocol analyzer that can capture and analyze network traffic to identify security issues.
-•	Aircrack: A tool focused on Wi-Fi security that can be used for network auditing and retrieving lost encryption keys.
-•	Nmap: A network reconnaissance tool that can be used to identify active hosts, open ports, and running services on the target network.
-•	Maltego: A vulnerability assessment tool that can prioritize scanning, detect vulnerabilities, and generate comprehensive reports.
+This archive collects four internship assignments on network and web security. The numbered files are the original reports. Project 2 also includes an editable document.
 
+## Reading guide
+
+| Resource | What to look for |
+| --- | --- |
+| Project reports 1–4 | Scope, observations and the reasoning behind each recommendation |
+| Project 2 document | An editable example of report structure |
+| Screenshots | Supporting context for the written observations |
+
+Historical observations may no longer apply. Redact personal information, internal addresses and sensitive evidence before sharing report excerpts.
+
+## Finding review worksheet
+
+Use this outline to turn an observation into a concise remediation ticket.
+
+- **Scope** — Identify the affected component and the review date.
+- **Evidence** — Record the minimum sanitized evidence and separate confirmed facts from assumptions.
+- **Impact** — Explain which users or services could be affected and why the issue matters.
+- **Action** — Assign a responsible team, recommended change and target date.
+- **Verification** — Document how the team confirmed the change and what risk remains.
+
+## Tools used during the internship
+
+| Area | Tools |
+| --- | --- |
+| Assessment and inventory | Nessus, Nexpose Community, Nikto, Nmap |
+| Network and wireless analysis | Wireshark, Aircrack-ng |
+| Relationship mapping | Maltego |
